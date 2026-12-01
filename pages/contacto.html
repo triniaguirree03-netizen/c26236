@@ -12,13 +12,13 @@
     /> 
     <!-- Nuestro css externo va como último link antes del title -->
     <link rel="stylesheet" href="../css/styles.css" />
-    <title>Contacto -Sanrio-cute-love-tienda-</title>
+    <title>Contacto| Sanriocutelove</title>
+    <meta name="description" content="Contactate con Sanriocutelove para consultas sobre peluches de Sanrio, stock, pedidos y envíos.">
+    <meta name="keywords" content="contacto Sanriocutelove, consultas peluches Sanrio, tienda kawaii">
+    <meta name="author" content="Sanriocutelove">
 </head>
 <body>
     <header>
-          <div class="div-logo">
-            <a class="logo" href="../index.html"></a>
-        </div>
 
          <nav class="header-nav">
             <ul>
@@ -33,7 +33,7 @@
         <section class="contacto">
             <h2 class="titulo-contacto text-secondary">¡Contáctanos!</h2>
             <p>Si tienes alguna pregunta, sugerencia o simplemente quieres decirnos hola, no dudes en enviarnos un mensaje. Estamos aquí para ayudarte y hacer que tu experiencia con nuestros productos sea lo más agradable posible.</p>
-            <form class="form-contacto" action="#" method="post">
+            <form class="form-contacto" action="https://formspree.io/f/mqpqnweb" method="post">
                 <label for="nombre">Nombre:</label>
                 <input type="text" id="nombre" name="nombre" required>
 
@@ -44,12 +44,12 @@
                 <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
 
                 <button type="submit" class="btn bg-secondary color-text">Enviar</button>
+              <p id="mensaje-formulario"></p>
             </form>
         </section>
     </main>
     <footer>
         <p>Garantía de ternura en cada paquete. Envíos seguros a todo el país.
-            Sitio-web realizado para Belu.
             "Sanrio-cute-love-tienda, amor en cada detalle".
         </p>
         <nav>
@@ -61,5 +61,6 @@
             </ul>
         </nav>
     </footer>
+    <script src="../js/script.js"></script>
 </body>
 </html>
