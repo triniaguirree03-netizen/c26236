@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "titulo": "Hello Kitty",
+    "descripcion": "Peluche adorable Hello Kitty",
+    "precio": 19000,
+    "imagen": "img/hellooo.jpg",
+    "alt": "Peluche adorable Hello Kitty",
+    "boton": "Comprar"
+  },
+  {
+    "id": 2,
+    "titulo": "Kuromi",
+    "descripcion": "Peluche adorable Kuromi",
+    "precio": 18000,
+    "imagen": "img/kuromi.jpg",
+    "alt": "Peluche adorable Kuromi",
+    "boton": "Comprar"
+  },
+  {
+    "id": 3,
+    "titulo": "Cinamoroll",
+    "descripcion": "Peluche adorable Cinamoroll",
+    "precio": 16000,
+    "imagen": "img/cinamo.jpg",
+    "alt": "Peluche adorable Cinamoroll",
+    "boton": "Comprar"
+  },
+  {
+    "id": 4,
+    "titulo": "Badtz-Maru",
+    "descripcion": "Peluche adorable Badtz-Maru",
+    "precio": 15000,
+    "imagen": "img/pingui.jpg",
+    "alt": "Peluche adorable Badtz-Maru",
+    "boton": "Comprar"
+  }
+]
